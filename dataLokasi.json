@@ -1,0 +1,23 @@
+[
+  {
+    "nama_kelas": "X RPL 1",
+    "jurusan": "Rekayasa Perangkat Lunak",
+    "lokasi": "Gedung A, Lantai 1, Ruang 101",
+    "wali_kelas": "Bapak Hendra",
+    "keterangan": "Dekat dengan gerbang utama dan ruang tata usaha"
+  },
+  {
+    "nama_kelas": "XI RPL 2",
+    "jurusan": "Rekayasa Perangkat Lunak",
+    "lokasi": "Gedung B, Lantai 2, Ruang Lab Komputer 2",
+    "wali_kelas": "Ibu Sari",
+    "keterangan": "Gunakan tangga sebelah utara dekat kantin"
+  },
+  {
+    "nama_kelas": "XII TKR 1",
+    "jurusan": "Teknik Kendaraan Ringan",
+    "lokasi": "Bengkel Otomotif, Area Belakang",
+    "wali_kelas": "Bapak Joko",
+    "keterangan": "Gedung terpisah di belakang lapangan upacara utama"
+  }
+]

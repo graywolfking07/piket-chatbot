@@ -1,0 +1,97 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; /* Membuat aplikasi berada persis di tengah layar */
+}
+
+.chat-container {
+    width: 100%;
+    max-width: 450px; /* Ukuran pas untuk layar HP maupun web */
+    height: 85vh;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.chat-header {
+    background-color: #0056b3; /* Biru Profesional */
+    color: #ffffff;
+    padding: 15px;
+    text-align: center;
+}
+
+.chat-header h2 { font-size: 1.2rem; margin-bottom: 3px;}
+.chat-header p { font-size: 0.9rem; opacity: 0.8; }
+
+.chat-box {
+    flex: 1;
+    padding: 15px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    background-color: #e5ddd5; /* Warna latar obrolan mirip WhatsApp */
+}
+
+.message {
+    max-width: 80%;
+    padding: 12px 15px;
+    border-radius: 15px;
+    font-size: 0.95rem;
+    line-height: 1.4;
+    word-wrap: break-word;
+}
+
+.bot-message {
+    background-color: #ffffff;
+    align-self: flex-start;
+    border-bottom-left-radius: 2px;
+}
+
+.user-message {
+    background-color: #dcf8c6; /* Hijau muda */
+    align-self: flex-end;
+    border-bottom-right-radius: 2px;
+}
+
+.chat-input-area {
+    display: flex;
+    padding: 12px;
+    background-color: #f0f0f0;
+}
+
+#user-input {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 25px;
+    outline: none;
+    font-size: 1rem;
+}
+
+#send-btn {
+    background-color: #0056b3;
+    color: white;
+    border: none;
+    padding: 0 20px;
+    margin-left: 10px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+#send-btn:hover { background-color: #004494; }
+#send-btn:disabled { background-color: #a0a0a0; cursor: not-allowed; }

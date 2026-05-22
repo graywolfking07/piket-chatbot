@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chatbot Meja Piket SMKN 5</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="chat-container">
+        <!-- Bagian Header Aplikasi -->
+        <header class="chat-header">
+            <h2>Asisten Meja Piket</h2>
+            <p>SMKN 5 Kota Bekasi</p>
+        </header>
+
+        <!-- Area Obrolan Utama -->
+        <div class="chat-box" id="chat-box">
+            <!-- Pesan Sambutan Default dari Bot -->
+            <div class="message bot-message">
+                <p>Halo Bapak/Ibu Guru! Saya Asisten AI Meja Piket SMKN 5. Ada yang bisa saya bantu terkait lokasi ruangan atau kelas hari ini?</p>
+            </div>
+        </div>
+
+        <!-- Kolom Input Pesan -->
+        <div class="chat-input-area">
+            <input type="text" id="user-input" placeholder="Tanya lokasi kelas (Contoh: X RPL 1)..." onkeypress="handleKeyPress(event)">
+            <button onclick="sendMessage()" id="send-btn">Kirim</button>
+        </div>
+    </div>
+
+    <!-- Menghubungkan ke logika JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
